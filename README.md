@@ -1,10 +1,10 @@
 # Gemini Safari 🦁🌿
 
-![Gemini Safari Show Screen](assets/example-show-screen1.png)
+![Gemini Safari Show Screen](assets/example-show-screen-1.png)
 
 ## Overview
 
-**Gemini Safari** is an interactive, real-time multimodal Web application that transforms live virtual tours into an immersive, agentic AI experience. Powered by **Gemini 3.8 Live API** and **Google's Agent Development Kit (ADK)**, Gemini Safari features a real-time voice tour guide capable of bidirectional speech and visual reasoning while autonomously modifying underlying database state based on natural language conversation.
+**Gemini Safari** is an interactive, real-time multimodal Web application that transforms live virtual tours into an immersive, agentic AI experience. Powered by **Gemini 3.8 Live API** and **Google's Agent Development Kit (ADK)**, Gemini Safari features a real-time Wildlife Expert Agent capable of bidirectional speech and visual reasoning while being able to control the immersion of the experience (such as the video speed and file source) by agentically modifying underlying database state based on natural language conversation.
 
 As tourists embark on a 3-minute safari across high-definition virtual wilderness environments (e.g., *Mount Kilimanjaro*, *Greenland Ice Sheet*, *Borneo Rainforest*), they can talk naturally to the AI Tour Guide. The AI guide can answer questions, look up wildlife facts on Wikipedia, adjust video speed, seek video timestamps, trigger educational overlay popups, and capture a final souvenir webcam photo—generating a custom AI postcard powered by **Nano Banana 2** on Google Cloud Agent Platform.
 
