@@ -59,7 +59,7 @@ class CloudStorageObject:
         return f"https://storage.googleapis.com/{bucket_name}/{file_name}"
 
     
-    def _generate_qr_code(self, social_url: str) -> str:
+    def _generate_qr_code(self, image_url: str) -> str:
         """Generates a QR code PNG image and returns it as a base64-encoded string."""
         qr = qrcode.QRCode(
             version=1,
@@ -67,7 +67,7 @@ class CloudStorageObject:
             box_size=10,
             border=4,
         )
-        qr.add_data(social_url)
+        qr.add_data(image_url)
         qr.make(fit=True)
         img = qr.make_image(fill_color="black", back_color="white")
 
